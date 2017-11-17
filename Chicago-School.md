@@ -1,1 +1,1 @@
-See [[Detroit School]]
+[Not a thing](https://ronjeffries.com/articles/015-11/tdd-mocks/). See [[Detroit School]]
