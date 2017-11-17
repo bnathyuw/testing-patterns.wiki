@@ -1,1 +1,1 @@
-Welcome to the testing-patterns wiki!
+Welcome to the Catalogue of Testing Patterns
